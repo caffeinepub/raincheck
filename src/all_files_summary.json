@@ -1,0 +1,20 @@
+{
+  "backend/main.mo": "Minimal Motoko canister actor with no methods.",
+  "feature_evidence.json": "JSON report listing implemented UI features, related files, components, tests, and metadata.",
+  "frontend-file-summaries.txt": "Reference file containing prewritten summaries for key frontend components and config files.",
+  "frontend/index.css": "Tailwind base/styles defining OKLCH color tokens, dark mode variables, and global background/foreground rules.",
+  "frontend/index.html": "Basic HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Main React component composing the landing page sections with a sky-to-white background gradient.",
+  "frontend/src/components/CategoryGridSection.tsx": "Bento-style category grid showing four rainwear categories with images, labels, and a CTA.",
+  "frontend/src/components/CustomLabSection.tsx": "Three‑step Custom Lab UI with icons and numbered cards for choosing, uploading, and previewing designs.",
+  "frontend/src/components/Footer.tsx": "Footer with brand info, social links, shop/support links, copyright, and a Caffeine attribution link.",
+  "frontend/src/components/HeroSection.tsx": "Hero section featuring animated gradient, headline, subheadline, CTA, and a styled hero illustration.",
+  "frontend/src/components/ProductRowSection.tsx": "Scrollable product row component displaying featured rainwear items with color-coded cards and add-to-cart buttons.",
+  "frontend/src/components/RaincheckNavbar.tsx": "Floating pill-shaped navbar showing the RainCheck logo, navigation links, and a cart icon with badge.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages a backend actor instance based on Internet Identity authentication, with query invalidation on identity change.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity auth provider and hook handling login, stored identity loading, and status management for the app.",
+  "frontend/src/index.css": "Tailwind base styles with custom OKLCH theme variables, dark mode values, global font setup, and utility classes including gradient animation and scrollbar styling.",
+  "frontend/src/main.tsx": "Application entry point initializing React, React Query, and Internet Identity provider before rendering the app.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending colors, fonts, radii, animations, and enabling plugins like typography and container queries.",
+  "project_state.json": "Metadata describing project state, build context, feature requirements, design system notes, and required asset list."
+}

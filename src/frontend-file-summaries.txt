@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that assembles the RainCheck landing page with navbar, hero, custom lab, category grid, product row, and footer sections in a single-page layout.",
+  "frontend/src/components/RaincheckNavbar.tsx": "Floating pill-shaped navigation bar with RainCheck logo, navigation links, and cart icon with badge count.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with animated gradient background, split layout featuring headline, subheadline, CTA button, and hero illustration image.",
+  "frontend/src/components/CustomLabSection.tsx": "Custom Lab section displaying a three-step process for creating personalized rainwear with icons and card-based UI.",
+  "frontend/src/components/CategoryGridSection.tsx": "Bento-style category grid showcasing four product categories with images, titles, and CTAs in a responsive layout.",
+  "frontend/src/components/ProductRowSection.tsx": "Horizontally scrollable product cards row displaying sample umbrellas, raincoats, and custom printing service with add-to-cart buttons.",
+  "frontend/src/components/Footer.tsx": "Footer component with brand information, navigation links, social media icons, and Caffeine attribution with UTM tracking.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for RainCheck's sky/indigo/yellow palette, rounded sans-serif typography, and hero gradient animation.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Nunito/Quicksand font family, additional border radius utilities, and RainCheck design system tokens."
+}

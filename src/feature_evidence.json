@@ -1,0 +1,158 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-the-raincheck-storefront-landing-page-ui-in-react-typescript-styled-with-tailwind-using-the-sky-indigo-yellow-color-ranges-and-a-consistent-weather-app-meets-streetwear-design-rounded-clean-ios-widget-like-cards-use-a-rounded-sans-serif-font-style-for-headings-and-body-via-css-tailwind-configuration-or-sensible-defaults-if-font-loading-is-not-available",
+      "featureTitle": "Create the RainCheck storefront landing page UI in React + TypeScript styled with Tailwind using the sky/indigo/yellow color ranges and a consistent \"Weather App meets Streetwear\" design (rounded, clean, iOS-widget-like cards). Use a rounded sans-serif font style for headings and body (via CSS/Tailwind configuration or sensible defaults if font loading is not available).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-floating-pill-shaped-navbar-with-a-raincheck-logo-cloud-droplet-icon-the-text-raincheck-nav-links-shop-rainwear-custom-lab-bulk-order-osis-class-and-a-cart-icon-on-the-right-with-a-bubble-badge-showing-a-sample-count",
+      "featureTitle": "Implement a floating pill-shaped Navbar with a RainCheck logo (cloud/droplet icon + the text \"RainCheck\"), nav links (\"Shop Rainwear\", \"Custom Lab\", \"Bulk Order (Osis/Class)\"), and a cart icon on the right with a bubble badge showing a sample count.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/RaincheckNavbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-hero-section-with-a-subtle-animated-gradient-background-blue-to-white-a-split-layout-left-copy-right-visual-headline-don-t-let-rain-ruin-your-outfit-sub-headline-aesthetic-umbrellas-raincoats-for-campus-commutes-custom-prints-available-and-a-rounded-full-primary-cta-button-labeled-shop-essentials",
+      "featureTitle": "Build the Hero section with a subtle animated gradient background (blue to white), a split layout (left copy, right visual), headline \"Don't Let Rain Ruin Your Outfit.\", sub-headline \"Aesthetic Umbrellas & Raincoats for Campus Commutes. Custom prints available!\", and a rounded-full primary CTA button labeled \"Shop Essentials\".",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-the-custom-lab-section-with-a-step-by-step-ui-card-layout-titled-make-it-yours-custom-print-containing-three-steps-1-choose-base-umbrella-raincoat-2-upload-logo-type-text-e-g-class-of-2026-3-preview-this-is-visual-ui-only-no-actual-upload-preview-functionality-required-use-lucide-icons-to-represent-steps",
+      "featureTitle": "Create the \"The Custom Lab\" section with a step-by-step UI card layout titled \"Make It Yours (Custom Print)\" containing three steps: (1) Choose Base (Umbrella/Raincoat), (2) Upload Logo / Type Text (e.g., \"Class of 2026\"), (3) Preview. This is visual UI only (no actual upload/preview functionality required). Use Lucide icons to represent steps.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CustomLabSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-bento-box-style-category-grid-section-with-four-category-tiles-1-large-transparent-aesthetic-with-an-image-and-a-shop-now-button-2-medium-foldable-tas-friendly-3-medium-heavy-duty-raincoats-ponchos-suits-4-small-shoe-covers-each-tile-should-look-clickable-and-include-a-clear-cta-affordance-button-or-link-styling",
+      "featureTitle": "Add a bento-box style Category Grid section with four category tiles: (1) Large: \"Transparent Aesthetic\" with an image and a \"Shop Now\" button, (2) Medium: \"Foldable / Tas Friendly\", (3) Medium: \"Heavy Duty Raincoats\" (Ponchos/Suits), (4) Small: \"Shoe Covers\". Each tile should look clickable and include a clear CTA affordance (button or link styling).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CategoryGridSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-horizontally-scrollable-product-cards-row-showcasing-sample-products-for-raincheck-e-g-umbrellas-foldable-golf-transparent-raincoats-ponchos-sets-and-a-custom-printing-service-card-each-product-card-should-include-product-name-category-label-price-sample-and-an-add-to-cart-button-ui-only",
+      "featureTitle": "Implement a horizontally scrollable Product Cards row showcasing sample products for RainCheck (e.g., Umbrellas: Foldable/Golf/Transparent; Raincoats: Ponchos/Sets; and a Custom Printing service card). Each product card should include: product name, category label, price (sample), and an \"Add to Cart\" button (UI only).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProductRowSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-use-lucide-react-icons-consistently-across-the-ui-navbar-logo-icon-cart-icon-and-custom-lab-step-icons-and-ensure-icons-match-the-rounded-modern-visual-style",
+      "featureTitle": "Use Lucide React icons consistently across the UI (navbar logo icon, cart icon, and Custom Lab step icons) and ensure icons match the rounded, modern visual style.",
+      "files": [
+        "frontend/src/components/CustomLabSection.tsx",
+        "frontend/src/components/RaincheckNavbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-generated-static-images-to-the-project-at-frontend-public-assets-generated-and-render-them-in-the-hero-visual-area-and-the-category-grid-tiles-do-not-serve-images-through-the-backend",
+      "featureTitle": "Add generated static images to the project at frontend/public/assets/generated and render them in the Hero visual area and the Category Grid tiles (do not serve images through the backend).",
+      "files": [
+        "frontend/src/components/RaincheckNavbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

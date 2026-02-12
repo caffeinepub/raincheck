@@ -1,0 +1,210 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "RainCheck Gen Z storefront landing page UI (React + Tailwind)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a single RainCheck landing page with a consistent Weather App × Streetwear aesthetic, sky/indigo/yellow accents, and rounded sans-serif typography.",
+      "acceptanceCriteria": [
+        "A single primary landing page renders without runtime errors.",
+        "Tailwind styling visibly uses sky/indigo/yellow for primary/accent states and maintains a rounded, card-based aesthetic throughout.",
+        "All user-facing copy is in English."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the main landing page composition (single-page layout) and assemble all required sections with consistent rounded, card-based styling."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add Tailwind base layers and global style tokens for the rounded, iOS-widget-like card aesthetic (shadows, blur, radius) and set a rounded sans-serif font stack for headings/body."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme to support the RainCheck design system: rounded font stack, consistent radii, and utility support for sky/indigo/yellow-forward UI styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add a floating pill-shaped Navbar with RainCheck logo, nav links, and a cart icon with a sample badge count.",
+      "acceptanceCriteria": [
+        "Navbar is pill-shaped, visually floating (e.g., shadow/blur) and remains readable across common viewport widths.",
+        "Logo contains both an icon and the \"RainCheck\" wordmark.",
+        "Cart icon includes a badge with a numeric value (static sample value is acceptable)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/RaincheckNavbar.tsx",
+          "operation": "create",
+          "description": "Create the floating pill-shaped navbar component with logo (icon + wordmark), the three required links, and a cart icon + static numeric badge. Use Lucide React icons. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the navbar into the landing page layout and ensure it remains floating and readable across viewport sizes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build the Hero section with animated blue→white gradient, split layout, exact headline/subheadline copy, and a rounded primary CTA, including a static generated image on the right.",
+      "acceptanceCriteria": [
+        "Hero includes an animated gradient background that transitions subtly without distracting flicker.",
+        "Headline, sub-headline, and CTA match the provided English text exactly.",
+        "Layout is split on desktop and stacks sensibly on mobile.",
+        "Right side renders a visual area using a generated static image asset (not fetched from backend)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create the hero section with subtle animated gradient background, responsive split layout, exact provided headline/subheadline/CTA text, and a right-side visual rendering the local static asset frontend/public/assets/generated/hero-rainwear-illustration.dim_1600x1000.png."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add global animation/keyframes and helper classes for the subtle hero gradient animation (blue to white) without flicker, aligning with the rounded modern look."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Hero section into the landing page as the top content region beneath the navbar."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create the presentational Custom Lab step-by-step card UI titled exactly \"Make It Yours (Custom Print)\" with three steps and Lucide icons.",
+      "acceptanceCriteria": [
+        "Section title matches exactly: \"Make It Yours (Custom Print)\".",
+        "All three steps are shown in order with icons and readable labels.",
+        "No file upload logic or preview rendering is required; the UI is presentational."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CustomLabSection.tsx",
+          "operation": "create",
+          "description": "Implement the Custom Lab section as a step-by-step card layout titled exactly \"Make It Yours (Custom Print)\" showing the 3 steps (Choose Base; Upload Logo / Type Text; Preview) with Lucide React icons. No functional upload/preview logic. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Custom Lab section into the landing page flow and ensure it matches the rounded, widget-like card styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a responsive bento-box Category Grid with four category tiles and clear CTA affordances, including an image + \"Shop Now\" on the large tile.",
+      "acceptanceCriteria": [
+        "A 4-tile bento grid is visible and responsive (reflows appropriately on small screens).",
+        "The \"Transparent Aesthetic\" tile includes both an image and a visible \"Shop Now\" button.",
+        "All tiles display the specified category names."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CategoryGridSection.tsx",
+          "operation": "create",
+          "description": "Create a 4-tile bento-style category grid with clickable styling and CTA affordances. Render local static images from: frontend/public/assets/generated/cat-transparent-umbrella.dim_1200x800.png (large tile with visible \"Shop Now\" button), frontend/public/assets/generated/cat-foldable-umbrella.dim_1200x800.png, frontend/public/assets/generated/cat-raincoat.dim_1200x800.png, and frontend/public/assets/generated/cat-shoe-covers.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Category Grid section into the landing page and ensure responsive bento reflow on small screens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement a horizontally scrollable row of product cards with sample products (umbrellas, raincoats, and custom printing service), each showing name, category, price, and an Add to Cart button (UI only).",
+      "acceptanceCriteria": [
+        "There is a horizontally scrollable row of product cards on the landing page.",
+        "At least one product card is shown for each: umbrellas, raincoats, and custom printing service.",
+        "Each card displays name, category, sample price, and an \"Add to Cart\" button (no backend/cart persistence required)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductRowSection.tsx",
+          "operation": "create",
+          "description": "Create a horizontally scrollable product cards row with sample umbrella products, raincoat products, and a custom printing service card. Each card includes name, category label, sample price, and an \"Add to Cart\" button (UI only)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Product Cards row into the landing page and ensure horizontal scrolling works on touch and desktop."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Use Lucide React icons consistently across navbar logo/cart and Custom Lab step indicators with consistent sizing/stroke weight.",
+      "acceptanceCriteria": [
+        "Lucide icons are used for the cart and step indicators.",
+        "Icon sizing and stroke weight are visually consistent across sections."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/RaincheckNavbar.tsx",
+          "operation": "modify",
+          "description": "Ensure the navbar uses Lucide React icons for the logo mark and cart, with consistent size and stroke weight. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/CustomLabSection.tsx",
+          "operation": "modify",
+          "description": "Ensure Lucide React step icons are used and visually consistent (size/stroke) with navbar icons. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add required generated static images under frontend/public/assets/generated and render them in the Hero and Category Grid (no backend image serving).",
+      "acceptanceCriteria": [
+        "All required generated images exist under frontend/public/assets/generated.",
+        "Hero and category tiles render using those local static assets.",
+        "No backend endpoints are created to provide images."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/raincheck-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated RainCheck wordmark logo image asset to the project (static file)."
+        },
+        {
+          "path": "frontend/public/assets/generated/hero-rainwear-illustration.dim_1600x1000.png",
+          "operation": "create",
+          "description": "Add the generated hero illustration image asset to the project (static file)."
+        },
+        {
+          "path": "frontend/public/assets/generated/cat-transparent-umbrella.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated category tile image asset for Transparent Aesthetic (static file)."
+        },
+        {
+          "path": "frontend/public/assets/generated/cat-foldable-umbrella.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated category tile image asset for Foldable / Tas Friendly (static file)."
+        },
+        {
+          "path": "frontend/public/assets/generated/cat-raincoat.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated category tile image asset for Heavy Duty Raincoats (static file)."
+        },
+        {
+          "path": "frontend/public/assets/generated/cat-shoe-covers.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated category tile image asset for Shoe Covers (static file)."
+        },
+        {
+          "path": "frontend/src/components/RaincheckNavbar.tsx",
+          "operation": "modify",
+          "description": "Render the local static logo asset frontend/public/assets/generated/raincheck-logo.dim_512x512.png within the navbar logo area, alongside the \"RainCheck\" wordmark."
+        }
+      ]
+    }
+  ]
+}

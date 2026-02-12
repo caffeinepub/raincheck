@@ -1,0 +1,186 @@
+{
+  "kind": "build_request",
+  "title": "Rebuild RainCheck storefront UI (Gen Z rainwear e-commerce landing)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create the RainCheck storefront landing page UI in React + TypeScript styled with Tailwind using the sky/indigo/yellow color ranges and a consistent \"Weather App meets Streetwear\" design (rounded, clean, iOS-widget-like cards). Use a rounded sans-serif font style for headings and body (via CSS/Tailwind configuration or sensible defaults if font loading is not available).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Build a vibrant, playful, and functional e-commerce website for a student-focused rainwear brand called \"RainCheck\"... Target audience is Gen Z.",
+          "Tailwind CSS (Use 'sky', 'indigo', and 'yellow' color ranges)",
+          "Aesthetic: \"Weather App\" meets \"Streetwear Brand\". Clean, rounded UI elements (like iOS widgets).",
+          "Typography: Rounded Sans-serif (like Nunito or Quicksand) for a friendly, approachable feel. Bold headings."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A single primary landing page renders without runtime errors.",
+        "Tailwind styling visibly uses sky/indigo/yellow for primary/accent states and maintains a rounded, card-based aesthetic throughout.",
+        "All user-facing copy is in English."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a floating pill-shaped Navbar with a RainCheck logo (cloud/droplet icon + the text \"RainCheck\"), nav links (\"Shop Rainwear\", \"Custom Lab\", \"Bulk Order (Osis/Class)\"), and a cart icon on the right with a bubble badge showing a sample count.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Navbar: - Floating pill-shaped navbar. - Logo: \"RainCheck\" with a cloud/droplet icon. - Links: \"Shop Rainwear\", \"Custom Lab\", \"Bulk Order (Osis/Class)\". - Right side: Cart icon with a bubble badge."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navbar is pill-shaped, visually floating (e.g., shadow/blur) and remains readable across common viewport widths.",
+        "Logo contains both an icon and the \"RainCheck\" wordmark.",
+        "Cart icon includes a badge with a numeric value (static sample value is acceptable)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build the Hero section with a subtle animated gradient background (blue to white), a split layout (left copy, right visual), headline \"Don't Let Rain Ruin Your Outfit.\", sub-headline \"Aesthetic Umbrellas & Raincoats for Campus Commutes. Custom prints available!\", and a rounded-full primary CTA button labeled \"Shop Essentials\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hero Section (Interactive Vibe): - Background: A subtle animated gradient (blue to white). - Headline: \"Don't Let Rain Ruin Your Outfit.\" (Large, Heavy Font). - Sub-headline: \"Aesthetic Umbrellas & Raincoats for Campus Commutes. Custom prints available!\" - CTA Button: \"Shop Essentials\" (Blue bg, White text, rounded-full). - Visual: A split layout. Left text, Right image placeholder of a clear transparent umbrella or a stylish raincoat."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero includes an animated gradient background that transitions subtly without distracting flicker.",
+        "Headline, sub-headline, and CTA match the provided English text exactly.",
+        "Layout is split on desktop and stacks sensibly on mobile.",
+        "Right side renders a visual area using a generated static image asset (not fetched from backend)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create the \"The Custom Lab\" section with a step-by-step UI card layout titled \"Make It Yours (Custom Print)\" containing three steps: (1) Choose Base (Umbrella/Raincoat), (2) Upload Logo / Type Text (e.g., \"Class of 2026\"), (3) Preview. This is visual UI only (no actual upload/preview functionality required). Use Lucide icons to represent steps.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "\"The Custom Lab\" (Highlight Feature): - A dedicated section with a \"Step-by-Step\" UI card. - Title: \"Make It Yours (Custom Print)\". - Step 1: Choose Base (Umbrella/Raincoat). - Step 2: Upload Logo / Type Text (e.g., \"Class of 2026\"). - Step 3: Preview. - Note for AI: Just create the visual layout for these steps using icons and cards."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section title matches exactly: \"Make It Yours (Custom Print)\".",
+        "All three steps are shown in order with icons and readable labels.",
+        "No file upload logic or preview rendering is required; the UI is presentational."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a bento-box style Category Grid section with four category tiles: (1) Large: \"Transparent Aesthetic\" with an image and a \"Shop Now\" button, (2) Medium: \"Foldable / Tas Friendly\", (3) Medium: \"Heavy Duty Raincoats\" (Ponchos/Suits), (4) Small: \"Shoe Covers\". Each tile should look clickable and include a clear CTA affordance (button or link styling).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Category Grid (Bento Box Style): - Box 1 (Large): \"Transparent Aesthetic\" (Korean style umbrellas). Image + \"Shop Now\" button. - Box 2 (Medium): \"Foldable / Tas Friendly\" (Compact umbrellas). - Box 3 (Medium): \"Heavy Duty Raincoats\" (Ponchos/Suits). - Box 4 (Small): \"Shoe Covers\" (To protect sneakers)."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 4-tile bento grid is visible and responsive (reflows appropriately on small screens).",
+        "The \"Transparent Aesthetic\" tile includes both an image and a visible \"Shop Now\" button.",
+        "All tiles display the specified category names."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement a horizontally scrollable Product Cards row showcasing sample products for RainCheck (e.g., Umbrellas: Foldable/Golf/Transparent; Raincoats: Ponchos/Sets; and a Custom Printing service card). Each product card should include: product name, category label, price (sample), and an \"Add to Cart\" button (UI only).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "The brand sells Umbrellas (Foldable, Golf, Transparent), Raincoats (Ponchos, Sets), and offers Custom Printing services (for school logos/names).",
+          "Product Cards (Scrollable Row"
+        ]
+      },
+      "acceptanceCriteria": [
+        "There is a horizontally scrollable row of product cards on the landing page.",
+        "At least one product card is shown for each: umbrellas, raincoats, and custom printing service.",
+        "Each card displays name, category, sample price, and an \"Add to Cart\" button (no backend/cart persistence required)."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Use Lucide React icons consistently across the UI (navbar logo icon, cart icon, and Custom Lab step icons) and ensure icons match the rounded, modern visual style.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Lucide React for icons"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Lucide icons are used for the cart and step indicators.",
+        "Icon sizing and stroke weight are visually consistent across sections."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add generated static images to the project at frontend/public/assets/generated and render them in the Hero visual area and the Category Grid tiles (do not serve images through the backend).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All required generated images exist under frontend/public/assets/generated.",
+        "Hero and category tiles render using those local static assets.",
+        "No backend endpoints are created to provide images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "Backend must remain a single Motoko actor (no additional backend services).",
+    "Use English for all user-facing UI text."
+  ],
+  "nonGoals": [
+    "Implementing real checkout, payments, shipping, or order management.",
+    "Implementing real cart persistence or inventory management.",
+    "Implementing actual file upload and live custom-print preview rendering (Custom Lab is UI-only).",
+    "Adding third-party authentication beyond Internet Identity."
+  ],
+  "imageRequirements": {
+    "required": [
+      "RainCheck wordmark logo with a simple cloud + droplet icon, flat vector style, electric blue and warning yellow accents on a soft light background (raincheck-logo.dim_512x512.png)",
+      "Stylish clear transparent umbrella or raincoat hero illustration, clean modern streetwear vibe, light background, high contrast (hero-rainwear-illustration.dim_1600x1000.png)",
+      "Transparent umbrella category tile illustration, minimal and modern, light background (cat-transparent-umbrella.dim_1200x800.png)",
+      "Foldable umbrella category tile illustration, minimal and modern, light background (cat-foldable-umbrella.dim_1200x800.png)",
+      "Heavy-duty raincoat/poncho category tile illustration, minimal and modern, light background (cat-raincoat.dim_1200x800.png)",
+      "Shoe covers category tile illustration, minimal and modern, light background (cat-shoe-covers.dim_1200x800.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "User-facing text must be English."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
